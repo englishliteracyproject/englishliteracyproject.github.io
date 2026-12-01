@@ -24,7 +24,14 @@
     </a>
     <ul class="nav-links">
       <li><a href="#" onclick="showPage('home')">Home</a></li>
-      <li><a href="#programs" onclick="showPage('home')">Programs</a></li>
+      <li class="dropdown">
+        <button class="nav-programs-toggle" type="button" aria-expanded="false"
+          onclick="toggleProgramsDropdown(event)">Programs ▾</button>
+        <ul class="nav-dropdown-content">
+          <li><a href="#" onclick="showPage('summer'); return false;">Summer Program</a></li>
+          <li><a href="#" onclick="showPage('winter'); return false;">Winter Program</a></li>
+        </ul>
+      </li>
       <li><a href="#connect" onclick="showPage('home')">Connect</a></li>
       <li><a href="#" onclick="showPage('ourteam')">Our Team</a></li>
       <li><a href="#" onclick="showPage('contact')">Contact</a></li>
@@ -85,19 +92,28 @@
       <div class="section-tag">// Programs</div>
       <div class="section-title">OUR <em>PROGRAMS</em></div>
       <div class="programs-grid">
-        <div class="program-card">
-          <span class="program-flag">🇨🇳</span>
-          <div class="program-title">CHINA PROGRAM</div>
-          <p class="program-desc">English tutoring for Chinese-speaking students, with lessons built around
-            conversational skills, reading comprehension, and academic English.</p>
-        </div>
-
-        <div class="program-card">
-          <span class="program-flag">📚</span>
-          <div class="program-title">ELEMENTARY ESOL</div>
+        <a href="#" class="program-card" onclick="showPage('summer'); return false;">
+          <span class="program-flag">𖤓</span>
+          <div class="program-title">SUMMER PILOT PROGRAM</div>
           <p class="program-desc">
-            We're expanding into elementary-school ESOL programs to help
-            younger English learners build language skills and confidence.
+            something
+          </p>
+        </a>
+
+        <a href="#" class="program-card" onclick="showPage('winter'); return false;">
+          <span class="program-flag">❅</span>
+          <div class="program-title">WINTER PROGRAM</div>
+          <p class="program-desc">
+            something
+          </p>
+        </a>
+
+        <div class="program-card esol-card">
+          <span class="program-flag">🏫</span>
+          <div class="program-title">ELEMENTARY ESOL PARTNERSHIP</div>
+          <p class="program-desc">
+            Partnership with a local elementary school ESOL program is now
+            underway to support younger English learners.
           </p>
         </div>
 
@@ -240,6 +256,31 @@
       </div>
     </section>
 
+    <div class="reach-stats">
+      <div class="section-tag">// ELP by the Numbers</div>
+      <div class="recap-grid">
+        <div class="stat-card">
+          <div class="stat-number">120+</div>
+          <div class="stat-label">Students</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">35+</div>
+          <div class="stat-label">Tutors</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">5</div>
+          <div class="stat-label">Countries Reached</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">$600+</div>
+          <div class="stat-label">Raised</div>
+        </div>
+      </div>
+    </div>
+    </section>
+    <br>
+    <br>
+
     <hr class="divider-dashed">
 
     <!-- HOW WE MEET -->
@@ -277,55 +318,32 @@
 
     <hr class="divider-dashed">
 
-    <!-- SUMMER PILOT RECAP -->
-    <section class="section" id="recap">
-      <div class="section-tag">// Summer Pilot 2026</div>
-      <div class="section-title">SUMMER PILOT PROGRAM <em>RECAP</em></div>
-      <p class="section-sub">In four weeks, our Summer Pilot helped over 40 students across five countries gain the
-        skills and confidence to speak English with ease.</p>
-
-      <div class="recap-grid">
-        <div class="stat-card">
-          <div class="stat-number">40+</div>
-          <div class="stat-label">Students Taught</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-number">60+</div>
-          <div class="stat-label">Students signed up for homework</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-number">5</div>
-          <div class="stat-label">Pilot Countries</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-number">$600+</div>
-          <div class="stat-label">Raised</div>
-        </div>
-
-      </div>
-
-      <ul class="recap-highlights">
-        <li>Week 1: Students learning English pronunciation</li>
-        <li>Week 2: Introduction to American culture + application outside of textbook</li>
-        <li>Week 3: Students ranging from 5-50 learned about activities, experiences, and school life</li>
-        <li>Week 4: ELP students finished our pilot program! They gained confidence and practice in using English</li>
-      </ul>
-
-      <div class="fundraising-gallery">
-        <div class="section-title">FUNDRAISING <em>HIGHLIGHTS</em></div>
-
-        <div class="fundraising-grid">
-          <div class="fundraising-photo pixel-box">
-            <img src="images/bakesale2.jpeg" alt="ELP bake sale fundraiser">
+    <!-- PHOTO CAROUSEL -->
+    <section class="section" id="carousel">
+      <div class="section-tag">// Photo Gallery</div>
+      <div class="section-title">ELP <em>IN PHOTOS</em></div>
+      <div class="carousel-stage" id="photo-carousel" aria-label="ELP photo gallery">
+        <button class="carousel-btn carousel-prev" type="button" aria-label="Previous photo"
+          onclick="changePhotoSlide(-1)">‹</button>
+        <div class="carousel-track" aria-live="polite">
+          <div class="carousel-slide active" aria-hidden="false">
+            <div class="carousel-photo-wrapper">
+              <img class="carousel-photo" src="images/bakesale2.jpeg" alt="ELP bake sale fundraiser">
+            </div>
+            <p class="carousel-caption">Our bake sale fundraiser — Rosie, Calvin, and Jason raised over $600 for the
+              Summer Pilot Program.</p>
           </div>
-          <div class="fundraising-photo pixel-box">
-            <img src="images/bakesale1.jpeg" alt="Bake sale fundraising event">
+          <div class="carousel-slide" aria-hidden="true">
+            <div class="carousel-photo-wrapper carousel-placeholder">📸</div>
+            <p class="carousel-caption">[Add a Summer Program photo and caption]</p>
+          </div>
+          <div class="carousel-slide" aria-hidden="true">
+            <div class="carousel-photo-wrapper carousel-placeholder">📸</div>
+            <p class="carousel-caption">[Add a tutoring session photo and caption]</p>
           </div>
         </div>
-        <p class="fundraising-caption">
-          Our bake sale fundraiser — Rosie, Calvin, Jason (left to right) — raised over $600 for our Summer Pilot
-          program!
-        </p>
+        <button class="carousel-btn carousel-next" type="button" aria-label="Next photo"
+          onclick="changePhotoSlide(1)">›</button>
       </div>
     </section>
 
@@ -389,6 +407,112 @@
 
   </div><!-- end home -->
 
+  <!-- SUMMER PROGRAM PAGE -->
+  <div id="page-summer" class="page">
+    <div class="page-hero">
+      <div class="hero-stars"></div>
+      <div class="page-hero-content">
+        <div class="hero-tag">Summer Program</div>
+        <h1>SUMMER PILOT PROGRAM</h1>
+        <p>Four weeks of English learning, practice, and connection.</p>
+      </div>
+    </div>
+    <div class="pixel-strip"></div>
+
+    <section class="section" id="recap">
+      <div class="section-tag">// Summer Pilot 2026</div>
+      <div class="section-title">PROGRAM <em>RECAP</em></div>
+      <p class="section-sub">In four weeks, our Summer Pilot helped over 50 students across five countries gain the
+        skills and confidence to speak English with ease.</p>
+
+      <div class="recap-grid">
+        <div class="stat-card">
+          <div class="stat-number">50+</div>
+          <div class="stat-label">Students Taught</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">4 weeks / 9 sessions</div>
+          <div class="stat-label">Program Length</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">5</div>
+          <div class="stat-label">Countries Reached</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">$600+</div>
+          <div class="stat-label">Raised</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">35+</div>
+          <div class="stat-label">Volunteers from 4 countries</div>
+        </div>
+      </div>
+
+      <ul class="recap-highlights">
+        <li>Weekly homework and learning materials included for all students</li>
+        <li>Week 1: Students learning English pronunciation</li>
+        <li>Week 2: Introduction to American culture + application outside of textbook</li>
+        <li>Week 3: Students ranging from 5-50 learned about activities, experiences, and school life</li>
+        <li>Week 4: ELP students finished our pilot program! They gained confidence and practice in using English</li>
+      </ul>
+
+      <div class="fundraising-gallery">
+        <div class="section-title">FUNDRAISING <em>HIGHLIGHTS</em></div>
+        <div class="fundraising-grid">
+          <div class="fundraising-photo pixel-box">
+            <img src="images/bakesale2.jpeg" alt="ELP bake sale fundraiser">
+          </div>
+          <div class="fundraising-photo pixel-box">
+            <img src="images/bakesale1.jpeg" alt="Bake sale fundraising event">
+          </div>
+        </div>
+        <p class="fundraising-caption">
+          Our bake sale fundraiser — Rosie, Calvin, Jason (left to right) — raised over $600 for our Summer Pilot
+          program!
+        </p>
+      </div>
+    </section>
+  </div>
+
+  <!-- WINTER PROGRAM PAGE -->
+  <div id="page-winter" class="page">
+    <div class="page-hero">
+      <div class="hero-stars"></div>
+      <div class="page-hero-content">
+        <div class="hero-tag">Winter Program</div>
+        <h1>WINTER PROGRAM</h1>
+        <p>English tutoring and conversation practice over an eight-week program.</p>
+      </div>
+    </div>
+    <div class="pixel-strip"></div>
+    <section class="section">
+      <div class="section-tag">// Program Details</div>
+      <div class="section-title">WINTER <em>PROGRAM</em></div>
+      <div class="recap-grid">
+        <div class="stat-card">
+          <div class="stat-number">80+</div>
+          <div class="stat-label">Students</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">8 weeks</div>
+          <div class="stat-label">Program Length</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">32</div>
+          <div class="stat-label">Sessions, about 1 hour each</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-number">9</div>
+          <div class="stat-label">Advanced conversation and feedback sessions</div>
+        </div>
+      </div>
+      <ul class="recap-highlights">
+        <li>Weekly 30-minute unstructured conversation and feedback sessions are available for advanced students.</li>
+        <li>Registration dates and curriculum details: [Add details when available]</li>
+      </ul>
+    </section>
+  </div>
+
   <!-- ══════════════════════════════════════════ -->
   <!-- TEAM PAGE                                   -->
   <!-- ══════════════════════════════════════════ -->
@@ -400,57 +524,161 @@
         <h1>OUR TEAM</h1>
         <p>Meet the dedicated leaders behind ELP</p>
         <p class="org-status">
-          ELP is officially registered with the state of Virginia
-          and advised by adults.
+          ELP is a nonstock corporation organized under the laws of Virginia, USA.
         </p>
       </div>
     </div>
     <div class="pixel-strip"></div>
 
     <div class="team-body">
-      <div class="team-section-label">▶ PRESIDENTS</div>
+      <div class="team-section-label">▶ ELP 2026–2027 OFFICER TEAM</div>
+
       <div class="team-row">
         <div class="person">
-          <img class="person-avatar" src="images/rosie.png" alt="Rosie L.">
-          <h3>Rosie L.</h3>
+          <div class="person-avatar placeholder-avatar">ZJ</div>
+          <h3>Zixian (Jason) Yan</h3>
           <p>President</p>
         </div>
         <div class="person">
-          <img class="person-avatar" src="images/jason.png" alt="Jason Y.">
-          <h3>Jason Y.</h3>
+          <div class="person-avatar placeholder-avatar">RL</div>
+          <h3>Rosie Liu</h3>
           <p>President</p>
         </div>
       </div>
 
-      <div class="team-section-label">▶ TEAM</div>
       <div class="team-row grid4">
-        <div class="person"><img class="person-avatar" src="images/abby.png" alt="Abby C.">
-          <h3>Abby C.</h3>
-          <p>Program Director</p>
+        <div class="person">
+          <div class="person-avatar placeholder-avatar">EB</div>
+          <h3>Ethan Bian</h3>
+          <p>Vice President</p>
         </div>
-        <div class="person"><img class="person-avatar" src="images/caroline.png" alt="Caroline F.">
-          <h3>Caroline F.</h3>
-          <p>Program Director</p>
-        </div>
-        <div class="person"><img class="person-avatar" src="images/oliver.png" alt="Oliver W.">
-          <h3>Oliver W.</h3>
-          <p>Program Director</p>
-        </div>
-        <div class="person"><img class="person-avatar" src="images/ellina.png" alt="Ellina S.">
-          <h3>Ellina S.</h3>
-          <p>Chinese Program Director</p>
-        </div>
-        <div class="person"><img class="person-avatar" src="images/ethan.png" alt="Ethan B.">
-          <h3>Ethan B.</h3>
-          <p>Secretary</p>
-        </div>
-        <div class="person"><img class="person-avatar" src="images/calvin.png" alt="Calvin H.">
-          <h3>Calvin H.</h3>
+        <div class="person">
+          <div class="person-avatar placeholder-avatar">CH</div>
+          <h3>Calvin Hurwitz</h3>
           <p>Treasurer</p>
         </div>
-        <div class="person"><img class="person-avatar" src="images/daisy.png" alt="Daisy L.">
-          <h3>Daisy L.</h3>
-          <p>Director of Tech</p>
+        <div class="person">
+          <div class="person-avatar placeholder-avatar">DL</div>
+          <h3>Daisy Lin</h3>
+          <p>Technology Manager</p>
+        </div>
+        <div class="person">
+          <div class="person-avatar placeholder-avatar">H</div>
+          <h3>Helen</h3>
+          <p>Outreach Manager</p>
+        </div>
+      </div>
+
+      <div class="team-row grid4">
+        <div class="person">
+          <div class="person-avatar placeholder-avatar">CY</div>
+          <h3>Caroline Yu</h3>
+          <p>Director of Curriculum (Chinese)</p>
+        </div>
+        <div class="person">
+          <div class="person-avatar placeholder-avatar">KK</div>
+          <h3>Kris Kang</h3>
+          <p>Director of Curriculum (Korean)</p>
+        </div>
+        <div class="person">
+          <div class="person-avatar placeholder-avatar">KL</div>
+          <h3>Kailin Liu</h3>
+          <p>Director of Tutoring (Chinese)</p>
+        </div>
+        <div class="person">
+          <div class="person-avatar placeholder-avatar">SJC</div>
+          <h3>Seowoo (Julia) Choi</h3>
+          <p>Director of Tutoring (Korean)</p>
+        </div>
+        <div class="person">
+          <div class="person-avatar placeholder-avatar">C</div>
+          <h3>Charles</h3>
+          <p>Director of Tutoring (Spanish)</p>
+        </div>
+      </div>
+
+      <div class="team-row grid4">
+        <div class="person">
+          <div class="person-avatar placeholder-avatar">J</div>
+          <h3>Jessica</h3>
+          <p>Chapter Lead — Virginia</p>
+        </div>
+        <div class="person">
+          <div class="person-avatar placeholder-avatar">J</div>
+          <h3>Joshua</h3>
+          <p>Chapter Lead — Michigan</p>
+        </div>
+        <div class="person">
+          <div class="person-avatar placeholder-avatar">C</div>
+          <h3>Chloe</h3>
+          <p>Chapter Lead — Canada</p>
+        </div>
+        <div class="person">
+          <div class="person-avatar placeholder-avatar">H</div>
+          <h3>Helen</h3>
+          <p>Chapter Lead — Washington State</p>
+        </div>
+        <div class="person">
+          <div class="person-avatar placeholder-avatar">VY</div>
+          <h3>Valerie Yang</h3>
+          <p>Chapter Lead — Indonesia</p>
+        </div>
+      </div>
+
+      <!-- Previous leadership dropdown -->
+      <div class="previous-leadership">
+        <button class="dropdown-toggle" onclick="togglePreviousLeadership()">
+          ▾ Previous Leadership (2025–2026)
+        </button>
+        <div class="dropdown-content" id="previous-leadership-content">
+          <div class="team-section-label">▶ 2025–2026 LEADERSHIP</div>
+          <div class="team-row grid4">
+            <div class="person">
+              <img class="person-avatar" src="images/rosie.png" alt="Rosie L." loading="lazy">
+              <h3>Rosie L.</h3>
+              <p>President</p>
+            </div>
+            <div class="person">
+              <img class="person-avatar" src="images/jason.png" alt="Jason Y." loading="lazy">
+              <h3>Jason Y.</h3>
+              <p>President</p>
+            </div>
+            <div class="person">
+              <img class="person-avatar" src="images/abby.png" alt="Abby C." loading="lazy">
+              <h3>Abby C.</h3>
+              <p>Program Director</p>
+            </div>
+            <div class="person">
+              <img class="person-avatar" src="images/caroline.png" alt="Caroline F." loading="lazy">
+              <h3>Caroline F.</h3>
+              <p>Program Director</p>
+            </div>
+            <div class="person">
+              <img class="person-avatar" src="images/oliver.png" alt="Oliver W." loading="lazy">
+              <h3>Oliver W.</h3>
+              <p>Program Director</p>
+            </div>
+            <div class="person">
+              <img class="person-avatar" src="images/ellina.png" alt="Ellina S." loading="lazy">
+              <h3>Ellina S.</h3>
+              <p>Chinese Program Director</p>
+            </div>
+            <div class="person">
+              <img class="person-avatar" src="images/ethan.png" alt="Ethan B." loading="lazy">
+              <h3>Ethan B.</h3>
+              <p>Secretary</p>
+            </div>
+            <div class="person">
+              <img class="person-avatar" src="images/calvin.png" alt="Calvin H." loading="lazy">
+              <h3>Calvin H.</h3>
+              <p>Treasurer</p>
+            </div>
+            <div class="person">
+              <img class="person-avatar" src="images/daisy.png" alt="Daisy L." loading="lazy">
+              <h3>Daisy L.</h3>
+              <p>Director of Tech</p>
+            </div>
+          </div>
         </div>
       </div>
     </div>
@@ -520,6 +748,14 @@
             <div class="student-note-body">We host sessions on Tencent Meeting and VooV. All tools are free and easy to
               set up.</div>
           </div>
+
+          <div class="contact-notice">
+            <div class="contact-notice-title">📧 PRIMARY COMMUNICATION: EMAIL</div>
+            <div class="contact-notice-body">
+              Email is our primary form of communication. Please check your spam or junk folder if you don't see a
+              reply from us within a few business days.
+            </div>
+          </div>
         </div>
 
         <div class="contact-form">
@@ -561,7 +797,7 @@
   </div>
 
   <footer>
-    <span>© 2025 ENGLISH LITERACY PROJECT</span> &nbsp;·&nbsp; CONNECTING LEARNERS ACROSS THE GLOBE ✈
+    <span>© 2026 ENGLISH LITERACY PROJECT</span> &nbsp;·&nbsp; CONNECTING LEARNERS ACROSS THE GLOBE ✈
   </footer>
 
   <script>
@@ -569,9 +805,32 @@
     function showPage(name) {
       document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
       document.getElementById('page-' + name).classList.add('active');
+      const programsDropdown = document.querySelector('.nav-links li.dropdown');
+      programsDropdown.classList.remove('open');
+      programsDropdown.querySelector('.nav-programs-toggle').setAttribute('aria-expanded', 'false');
       window.scrollTo({ top: 0 });
       // re-trigger reveal for new page
       triggerReveal();
+    }
+
+    function toggleProgramsDropdown(event) {
+      const dropdown = event.currentTarget.closest('.dropdown');
+      const isOpen = dropdown.classList.toggle('open');
+      event.currentTarget.setAttribute('aria-expanded', String(isOpen));
+    }
+
+    let activePhotoSlide = 0;
+
+    function changePhotoSlide(direction) {
+      const slides = document.querySelectorAll('#photo-carousel .carousel-slide');
+      slides[activePhotoSlide].classList.remove('active');
+      slides[activePhotoSlide].classList.remove('rotate-next', 'rotate-prev');
+      slides[activePhotoSlide].setAttribute('aria-hidden', 'true');
+      activePhotoSlide = (activePhotoSlide + direction + slides.length) % slides.length;
+      slides[activePhotoSlide].classList.remove('rotate-next', 'rotate-prev');
+      slides[activePhotoSlide].classList.add('active');
+      slides[activePhotoSlide].classList.add(direction > 0 ? 'rotate-next' : 'rotate-prev');
+      slides[activePhotoSlide].setAttribute('aria-hidden', 'false');
     }
 
     // ── FORM ──────────────────────────────────────
@@ -766,10 +1025,44 @@
         '我们的课程通过腾讯会议和 VooV 进行。所有工具均可免费使用，且设置简单。',
 
       // FOOTER
-      '© 2025 ENGLISH LITERACY PROJECT':
-        '© 2025 英语素养计划',
+      '© 2026 ENGLISH LITERACY PROJECT':
+        '© 2026 英语素养计划',
       'CONNECTING LEARNERS ACROSS THE GLOBE ✈':
         '连接全球英语学习者 ✈',
+
+      // NEW PROGRAMS
+      'SUMMER PILOT PROGRAM': '暑期试点项目',
+      'WINTER PROGRAM': '冬季项目',
+      'ELEMENTARY ESOL PARTNERSHIP': '小学ESOL合作伙伴关系',
+      'Partnership with a local elementary school ESOL program is now\n            underway to support younger English learners.': '与当地小学ESOL项目的合作现已启动，以支持年龄较小的英语学习者。',
+
+      // NEW STATS
+      '4 weeks / 9 sessions': '4周 / 9次课程',
+      'Countries Reached': '覆盖国家',
+      'Volunteers from 4 countries': '来自4个国家的志愿者',
+      'Weekly homework and learning materials included for all students': '所有学生均包含每周作业和学习材料',
+
+      // ORG STATUS
+      'ELP is a nonstock corporation organized under the laws of Virginia, USA.': 'ELP 是一家根据美国弗吉尼亚州法律组织的非股份公司。我们不是501(c)(3)非营利组织。',
+
+      // TEAM PAGE
+      'ELP 2026–2027 OFFICER TEAM': 'ELP 2026–2027 年官员团队',
+      'Vice President': '副主席',
+      'Treasurer': '财务主管',
+      'Technology Manager': '技术经理',
+      'Outreach Manager': '外联经理',
+      'Director of Curriculum (Chinese)': '课程开发主管（中文）',
+      'Director of Curriculum (Korean)': '课程开发主管（韩文）',
+      'Director of Tutoring (Chinese)': '辅导主管（中文）',
+      'Director of Tutoring (Korean)': '辅导主管（韩文）',
+      'Director of Tutoring (Spanish)': '辅导主管（西班牙文）',
+      'Chapter Lead': '分会负责人',
+      '▾ Previous Leadership (2025–2026)': '▾ 以前的领导层（2025–2026）',
+      '▴ Previous Leadership (2025–2026)': '▴ 以前的领导层（2025–2026）',
+
+      // CONTACT NOTICE
+      '📧 PRIMARY COMMUNICATION: EMAIL': '📧 主要沟通方式：电子邮件',
+      'Email is our primary form of communication. Please check your spam or junk folder if you don\'t see a\n              reply from us within a few business days.': '电子邮件是我们的主要沟通方式。如果在几个工作日内没有收到我们的回复，请检查您的垃圾邮件或垃圾邮件文件夹。',
 
       // BUTTONS
       '▶ GET INVOLVED': '▶ 加入我们',
@@ -813,7 +1106,7 @@
       nodes.forEach(node => {
         const original = node._originalText;
         const trimmed = original.trim().replace(/\s+/g, ' ');
-        
+
         const translated = translations[trimmed];
 
         if (language === 'zh' && translated) {
@@ -854,6 +1147,19 @@
 
 
     // Default language: English
+
+    // ── PREVIOUS LEADERSHIP DROPDOWN ──────────────
+    function togglePreviousLeadership() {
+      const content = document.getElementById('previous-leadership-content');
+      const btn = document.querySelector('.dropdown-toggle');
+      if (content.style.display === 'block') {
+        content.style.display = 'none';
+        btn.textContent = '▾ Previous Leadership (2025–2026)';
+      } else {
+        content.style.display = 'block';
+        btn.textContent = '▴ Previous Leadership (2025–2026)';
+      }
+    }
 
   </script>
 
