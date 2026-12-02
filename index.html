@@ -435,12 +435,8 @@
           <div class="stat-label">Students Taught</div>
         </div>
         <div class="stat-card">
-          <div class="stat-number">4 weeks / 9 sessions</div>
+          <div class="stat-number">4 weeks / 12 sessions</div>
           <div class="stat-label">Program Length</div>
-        </div>
-        <div class="stat-card">
-          <div class="stat-number">5</div>
-          <div class="stat-label">Countries Reached</div>
         </div>
         <div class="stat-card">
           <div class="stat-number">$600+</div>
@@ -513,6 +509,50 @@
       <ul class="recap-highlights">
         <li>Weekly 30-minute unstructured conversation and feedback sessions are available for advanced students.</li>
       </ul>
+
+      <!-- Sample lesson dropdown -->
+      <div class="sample-lesson">
+        <button class="dropdown-toggle" onclick="toggleSampleLesson()">
+          ▾ Sample Lesson
+        </button>
+        <div class="dropdown-content" id="sample-lesson-content">
+          <p><strong>Meeting Topic:</strong> Presentation on a Public-Welfare Spoken English Course</p>
+          <p><strong>Meeting Summary:</strong> This session focused on vocabulary related to school and home life. It included interactive, all-English speaking practice and a Q&amp;A segment, while also outlining channels for post-class exercises and arrangements for one-on-one tutoring.</p>
+          <p><strong>Taught by:</strong> Jason Yan</p>
+          <hr>
+          <h3>I. Instruction on Vocabulary for School and Home Life</h3>
+          <p>The first part of the session covered foundational English vocabulary, sentence patterns, and grammar relevant to school and home environments.</p>
+          <h4>1. School-Related Vocabulary and Sentence Patterns</h4>
+          <p><strong>School Facilities and Activities:</strong> Participants learned English terms for locations such as classrooms, laboratories, gymnasiums, outdoor areas, sports courts, infirmaries, restrooms, and offices, along with associated action-based sentence patterns.</p>
+          <p><strong>Daily School Schedules:</strong> The session explained how to describe a typical school day in English, covering events such as classes, lunch, breaks, lab activities, and after-school clubs.</p>
+          <p><strong>Common Classroom Expressions:</strong> Participants learned polite phrases frequently used in an English-speaking classroom, including asking for permission to enter, apologizing for being late, requesting repetition, borrowing items, and expressing gratitude.</p>
+          <h4>2. Home-Related Vocabulary and Grammar</h4>
+          <p><strong>Family Members and Chores:</strong> The session covered terms for family members, as well as vocabulary related to household chores like cleaning rooms, washing dishes, and doing laundry.</p>
+          <p><strong>Adverbs of Frequency and the Past Tense:</strong> Instruction was provided on the use of adverbs of frequency, with a focus on the rules for forming the past tense of common verbs.</p>
+          <p><strong>Family Activities and Holidays:</strong> Participants learned vocabulary for activities such as family meals, watching movies, and visiting relatives or friends, as well as English terms and sentence patterns for holidays like the Spring Festival and the Mid-Autumn Festival.</p>
+          <h3>II. All-English Interactive Speaking Session</h3>
+          <p>The latter part of the session transitioned into an entirely English-speaking environment, where participants engaged in self-introductions and topical discussions to enhance their practical speaking skills.</p>
+          <h4>1. Participant Self-Introductions</h4>
+          <p><strong>Amelia’s Learning Goals:</strong> Amelia, a 50-year-old from Xi’an who works in cultural relic management, aims to learn English to facilitate future travel abroad and improve her cross-cultural communication skills.</p>
+          <p><strong>Ava’s Study-Abroad Plans:</strong> Ava, a university student majoring in Animal Science, hopes to improve her fluency through this course as she prepares for future studies in the UK or the United States.</p>
+          <p><strong>Eleanor’s Professional Background:</strong> Eleanor, a former instructor of classical Chinese dance and Peking Opera, seeks to improve her everyday spoken English for professional purposes.</p>
+          <p><strong>Charlotte’s Studies and Interests:</strong> Currently in the 8th grade, Charlotte enjoys English and drawing, and plans to study abroad in the future.</p>
+          <h4>2. Conversational Topics</h4>
+          <p><strong>Exploring Chinese and Western Cultures:</strong> Amelia and Eleanor discussed Chinese cuisine and regional culture, covering topics such as the culinary delights of Xi’an, historical figures from Shandong, and the scenic landscapes of Qingdao.</p>
+          <p><strong>Comparing Chinese and American Education Systems:</strong> Jason and Charlotte discussed the differences in science curricula between China and the U.S., as well as preferences for studying STEM subjects versus the humanities.</p>
+          <p><strong>Environmental Protection and Weather:</strong> Charlotte shared the current weather in Chongqing and expressed her concerns regarding global warming, along with her thoughts on environmental initiatives like tree planting.</p>
+          <h3>III. Course Q&amp;A and Future Arrangements</h3>
+          <h4>1. Course Logistics</h4>
+          <p><strong>Pronunciation Practice and Assignments:</strong> The course team will distribute lesson materials and exercises via the email addresses provided during registration and through the WeChat group. Students may submit voice recordings in the WeChat group to receive feedback on their pronunciation.</p>
+          <p><strong>One-on-One Tutoring:</strong> As most of our volunteer instructors are American high school students currently navigating their own academic pressures, we are unable to provide consistent one-on-one tutoring. However, we will address common questions within the WeChat group.</p>
+          <h4>2. Course Objectives and Recommendations</h4>
+          <p><strong>Project Origins:</strong> Jason explained that the project was initiated to help Chinese students overcome the lack of an immersive environment for daily English conversation, thereby enhancing their practical communication skills.</p>
+          <p><strong>Tips for Improving Spoken English:</strong> Jason advises students to speak at a measured pace—avoiding excessive speed, which can lead to awkward pauses or a lack of clarity—and encourages them to overcome any hesitation and practice speaking as often as possible.</p>
+          <h3>IV. Action Items</h3>
+          <p>Resend the WeChat group QR code, this week’s presentation slides, and the exercises to the registered email addresses and the WeChat group. <strong>@EnglishLiteracyPro</strong></p>
+          <p>Address student questions regarding homework assignments within the WeChat group. <strong>@EnglishLiteracyPro</strong></p>
+        </div>
+      </div>
     </section>
   </div>
 
@@ -611,11 +651,6 @@
           <div class="person-avatar placeholder-avatar">J</div>
           <h3>Joshua</h3>
           <p>Chapter Lead — Michigan</p>
-        </div>
-        <div class="person">
-          <div class="person-avatar placeholder-avatar">C</div>
-          <h3>Chloe</h3>
-          <p>Chapter Lead — Canada</p>
         </div>
         <div class="person">
           <div class="person-avatar placeholder-avatar">H</div>
@@ -929,7 +964,6 @@
         '以下是 ELP 学生和导师所在的国家。',
       'China': '中国',
       'United States': '美国',
-      'Canada': '加拿大',
       'Switzerland': '瑞士',
       'Ireland': '爱尔兰',
 
@@ -1041,7 +1075,7 @@
       'Partnership with a local elementary school ESOL program is now\n            underway to support younger English learners.': '与当地小学ESOL项目的合作现已启动，以支持年龄较小的英语学习者。',
 
       // NEW STATS
-      '4 weeks / 9 sessions': '4周 / 9次课程',
+      '4 weeks / 12 sessions': '4周 / 12次课程',
       'Countries Reached': '覆盖国家',
       'Volunteers from 4 countries': '来自4个国家的志愿者',
       'Weekly homework and learning materials included for all students': '所有学生均包含每周作业和学习材料',
@@ -1063,6 +1097,10 @@
       'Chapter Lead': '分会负责人',
       '▾ Previous Leadership (2025–2026)': '▾ 以前的领导层（2025–2026）',
       '▴ Previous Leadership (2025–2026)': '▴ 以前的领导层（2025–2026）',
+
+      // SAMPLE LESSON
+      '▾ Sample Lesson': '▾ 示例课程',
+      '▴ Sample Lesson': '▴ 示例课程',
 
       // CONTACT NOTICE
       '📧 PRIMARY COMMUNICATION: EMAIL': '📧 主要沟通方式：电子邮件',
@@ -1162,6 +1200,19 @@
       } else {
         content.style.display = 'block';
         btn.textContent = '▴ Previous Leadership (2025–2026)';
+      }
+    }
+
+    // ── SAMPLE LESSON DROPDOWN ──────────────
+    function toggleSampleLesson() {
+      const content = document.getElementById('sample-lesson-content');
+      const btn = document.querySelector('.sample-lesson .dropdown-toggle');
+      if (content.style.display === 'block') {
+        content.style.display = 'none';
+        btn.textContent = '▾ Sample Lesson';
+      } else {
+        content.style.display = 'block';
+        btn.textContent = '▴ Sample Lesson';
       }
     }
 

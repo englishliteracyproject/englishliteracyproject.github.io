@@ -1280,6 +1280,11 @@
 .previous-leadership {
   margin-top: 3rem;
 }
+
+/* ─── SAMPLE LESSON DROPDOWN ─────────────── */
+.sample-lesson {
+  margin-top: 1.5rem;
+}
 .dropdown-toggle {
   font-family: 'Press Start 2P', monospace;
   font-size: 11px;
