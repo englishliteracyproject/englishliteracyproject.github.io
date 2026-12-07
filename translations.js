@@ -182,6 +182,8 @@ window.translations = {
   '◆ OUR PROGRAMS': '◆ 我们的项目',
   '▶ CONTACT US': '▶ 联系我们',
   '▶ SEND MAIL ✈': '▶ 发送邮件 ✈',
+  'Programs ▾': '项目 ▾',
+  'Partnership with a local elementary school ESOL program is now underway to support younger English learners.': '我们已与当地小学的ESOL项目展开合作，帮助年幼的英语学习者成长。',
 
   // NEW HOME AND PROGRAM PAGE COPY
   '// Our Reach': '我们的覆盖范围',

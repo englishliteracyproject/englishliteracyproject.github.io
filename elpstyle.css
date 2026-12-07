@@ -36,6 +36,13 @@
       line-height: 1.5;
       overflow-x: hidden;
     }
+
+    /* Use a Chinese typeface when the language toggle switches the page to Simplified Chinese. */
+    html[lang="zh-CN"] body,
+    html[lang="zh-CN"] body * {
+      font-family: 'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', sans-serif !important;
+      letter-spacing: normal;
+    }
  
     /* ─── SCANLINE OVERLAY ───────────────────────── */
     body::after {
