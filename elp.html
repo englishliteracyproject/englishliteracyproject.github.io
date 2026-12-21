@@ -393,6 +393,56 @@
       </div>
     </section>
 
+    <hr class="divider-dashed">
+
+    <!-- SCHOOL PARTNERS -->
+    <section class="section" id="partners">
+      <div class="section-tag">// Our Partners</div>
+      <div class="section-title">SCHOOL ORGANIZATION PARTNERS</div>
+      <div class="partner-stage" id="partner-carousel" aria-label="School organization partners">
+        <button class="partner-btn partner-prev" type="button" aria-label="Previous organizations" onclick="changePartnerSlide(-1)">‹</button>
+        <div class="partner-track" id="partner-track">
+          <div class="partner-slide" aria-hidden="false">
+            <div class="partner-card">
+              <div class="partner-placeholder"><img src="images/mcshs.jpg" alt="Mclean Spanish Honor Society"></div>
+              <div class="partner-name">Mclean Spanish Honor Society</div>
+            </div>
+            <div class="partner-card">
+              <div class="partner-placeholder"><img src="images/tjshs.jpg" alt="TJ Spanish Honor Society"></div>
+              <div class="partner-name">TJ Spanish Honor Society</div>
+            </div>
+            <div class="partner-card">
+              <div class="partner-placeholder"><img src="images/mcfhs.jpg" alt="Mclean French Honor Society"></div>
+              <div class="partner-name">Mclean French Honor Society</div>
+            </div>
+            <div class="partner-card">
+              <div class="partner-placeholder"><img src="images/mckc.jpg" alt="Mclean Korean Club"></div>
+              <div class="partner-name">Mclean Korean Club</div>
+            </div>
+          </div>
+          <div class="partner-slide" aria-hidden="true">
+            <div class="partner-card">
+              <div class="partner-placeholder"><img src="images/swtalks.jpg" alt="Sweettalks Literary"></div>
+              <div class="partner-name">Sweettalks Literary</div>
+            </div>
+            <div class="partner-card">
+              <div class="partner-placeholder"><img src="images/tjchs.jpg" alt="TJ Chinese Honor Society"></div>
+              <div class="partner-name">TJ Chinese Honor Society</div>
+            </div>
+            <div class="partner-card">
+              <div class="partner-placeholder"><img src="images/tjkcc.jpg" alt="TJ Korean Culture Club"></div>
+              <div class="partner-name">TJ Korean Culture Club</div>
+            </div>
+            <div class="partner-card">
+              <div class="partner-placeholder"><img src="images/mccc.jpg" alt="Mclean Chinese Club"></div>
+              <div class="partner-name">Mclean Chinese Club</div>
+            </div>
+          </div>
+        </div>
+        <button class="partner-btn partner-next" type="button" aria-label="Next organizations" onclick="changePartnerSlide(1)">›</button>
+      </div>
+    </section>
+
     <!-- CTA -->
     <section class="cta-section">
       <div class="hero-stars"></div>
@@ -833,6 +883,18 @@
       slides[activePhotoSlide].classList.add('active');
       slides[activePhotoSlide].classList.add(direction > 0 ? 'rotate-next' : 'rotate-prev');
       slides[activePhotoSlide].setAttribute('aria-hidden', 'false');
+    }
+
+    let activePartnerSlide = 0;
+
+    function changePartnerSlide(direction) {
+      const track = document.getElementById('partner-track');
+      const slides = document.querySelectorAll('#partner-carousel .partner-slide');
+      if (slides.length === 0 || !track) return;
+      slides[activePartnerSlide].setAttribute('aria-hidden', 'true');
+      activePartnerSlide = (activePartnerSlide + direction + slides.length) % slides.length;
+      slides[activePartnerSlide].setAttribute('aria-hidden', 'false');
+      track.style.transform = `translateX(${-activePartnerSlide * 50}%)`;
     }
 
     // ── FORM ──────────────────────────────────────

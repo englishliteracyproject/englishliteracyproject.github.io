@@ -83,6 +83,18 @@ window.translations = {
   'Instagram': 'Instagram',
   'Email': '电子邮件',
 
+  // SCHOOL PARTNERS
+  '// Our Partners': '// 学校社团合作伙伴',
+  'SCHOOL ORGANIZATION PARTNERS': '学校社团合作伙伴',
+  'Mclean Spanish Honor Society': '麦克莱恩西班牙语荣誉学会',
+  'TJ Spanish Honor Society': 'TJ 西班牙语荣誉学会',
+  'Mclean French Honor Society': '麦克莱恩法语荣誉学会',
+  'Mclean Korean Club': '麦克莱恩韩语俱乐部',
+  'Sweettalks Literary': 'Sweettalks 文学社',
+  'TJ Chinese Honor Society': 'TJ 中文荣誉学会',
+  'TJ Korean Culture Club': 'TJ 韩国文化俱乐部',
+  'Mclean Chinese Club': '麦克莱恩中文俱乐部',
+
   // CTA
   'READY TO GET INVOLVED?': '准备好加入我们了吗？',
   "Whether you want to volunteer as a tutor, refer a student, or simply learn more — we'd love to hear from you.":

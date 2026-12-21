@@ -895,6 +895,117 @@
     }
     footer span { color: var(--gold); }
  
+    /* ═════════════════════════════════════════════════════════════════════════════════════════════════ */
+    /* SCHOOL PARTNERS CAROUSEL                                       */
+    /* ═════════════════════════════════════════════════════════════════════════════════════════════════ */
+    .partner-stage {
+      position: relative;
+      max-width: 1000px;
+      margin: 2.5rem auto;
+      overflow: hidden;
+      padding: 0 50px;
+      box-sizing: border-box;
+    }
+    .partner-btn {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--navy);
+      border: 4px solid var(--gold);
+      box-shadow: 5px 5px 0 var(--amber);
+      color: var(--gold);
+      font-size: 28px;
+      width: 50px;
+      height: 50px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      z-index: 10;
+      user-select: none;
+      flex-shrink: 0;
+      line-height: 1;
+    }
+    .partner-btn:hover {
+      background: var(--ocean);
+      transform: translateY(-50%) translateY(2px);
+      box-shadow: 3px 3px 0 var(--amber);
+    }
+    .partner-btn.partner-prev { left: 0; }
+    .partner-btn.partner-next { right: 0; }
+    .partner-track {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      width: 200%;           /* two slides of 4 cards each */
+      transition: transform 0.5s ease;
+      box-sizing: border-box;
+    }
+    .partner-slide {
+      flex: 0 0 50%;         /* one page = 4 cards side by side */
+      display: flex;
+      flex-direction: row;
+      flex-wrap: nowrap;
+      align-items: center;
+      justify-content: center;
+      gap: 1.5rem;
+      padding: 1rem;
+      box-sizing: border-box;
+    }
+    .partner-card {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.5rem;
+      padding: 0.5rem;
+      text-align: center;
+      font-family: 'Silkscreen', monospace;
+      font-size: 13px;
+      color: var(--navy);
+      width: auto;
+      min-width: 90px;
+      max-width: 160px;
+      flex-shrink: 1;
+      transition: opacity 0.2s;
+    }
+    .partner-card:hover { opacity: 0.85; }
+
+    .partner-placeholder {
+      width: 100%;
+      max-width: 140px;
+      height: auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .partner-placeholder img {
+      display: block;
+      width: 100%;
+      height: auto;
+      max-width: 140px;
+    }
+
+    .partner-name {
+      margin-top: 0.4rem;
+      font-size: 13px;
+      line-height: 1.3;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 200px;
+    }
+
+    @media (max-width: 700px) {
+      .partner-stage { padding: 0 30px; }
+      .partner-btn { width: 42px; height: 42px; font-size: 22px; }
+      .partner-slide { gap: 1rem; padding: 0.5rem; }
+      .partner-card { min-width: 80px; max-width: 130px; font-size: 12px; }
+      .partner-placeholder { max-width: 100px; }
+      .partner-placeholder img { max-width: 100px; }
+      .partner-name { font-size: 12px; max-width: 150px; }
+    }
     /* ─── SCROLL FADE-IN ─────────────────────── */
     .reveal {
       opacity: 0;
